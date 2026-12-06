@@ -4,7 +4,8 @@
 --  Cada control aparece con un Tooltip explicando qué prueba.
 -- ══════════════════════════════════════════════════════════════
 
-local AlanUI = loadstring(readfile("AlanUI.lua"))()
+loadstring(game:HttpGet("https://github.com/alanbeikers9/AlanUI/blob/main/AlanUI.lua"))()
+
 
 -- Como se cargo la librería: lo leen el reporte de «Correr prueba» y la prueba
 -- «Carga de la librería». Esta vitrina carga el AlanUI.lua local (modo desarrollo).
