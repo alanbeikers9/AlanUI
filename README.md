@@ -152,7 +152,7 @@ Todos son opcionales: si no pasas nada, la ventana se crea con estos valores.
 ¿Prefieres ver todo funcionando antes de leer la referencia? Ejecuta la **vitrina**: una ventana de AlanUI con **6 pestañas** (Controles, Ventana y layout, Alertas, Estados, APIs y diagnóstico, y **Fugas y Mini**) donde cada control y cada función aparece en vivo, con un tooltip que explica qué demuestra.
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/AlanUI/refs/heads/main/AlanUI_Vitrina.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alanbeikers9/AlanUI/refs/heads/main/AlanUI_Vitrina_Local.lua"))()
 ```
 
 Para probar cambios locales sin subirlos, poné `getgenv().ALANUI_LOCAL = true` antes de ejecutar la vitrina y dejá `AlanUI.lua` en la carpeta de tu ejecutor: en ese caso carga con `loadstring(readfile("AlanUI.lua"))` y el reporte lo marca como modo desarrollo.
